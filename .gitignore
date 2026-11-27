@@ -1,0 +1,5 @@
+simulation/register_file_sim
+obj_dir/
+*.o
+*.a
+
